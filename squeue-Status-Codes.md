@@ -39,7 +39,7 @@ A full list of these Job State codes can be found in [Slurm’s documentation.](
 | `PartitionMaxJobsLimit`  | Maximum number of jobs for your job’s partition have been met; job will run eventually.     |
 | `PartitionNodeLimit`	   | All nodes assigned to your job’s specified partition are in use; job will run eventually.   |
 | `AssociationCpuLimit`	   | All CPUs assigned to your job’s specified association are in use; job will run eventually.  |
-| `AssociationMaxJobsLimit`| Maximum number of jobs for your job’s association have been met; job will run eventually.   |
+| `AssociationMaxJobsLimit`| Maximum number of jobs for your job’s association have been met; Often means your allocation has expired and cannot run jobs.   |
 | `AssociationNodeLimit`   | All nodes assigned to your job’s specified association are in use; job will run eventually. |
 
 A full list of these Job Reason Codes can be found [in Slurm’s documentation.](https://slurm.schedmd.com/squeue.html#lbAF)
