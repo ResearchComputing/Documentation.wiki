@@ -56,12 +56,10 @@ Now create a job script called `run_hello.sh` that will submit all instances of 
  
 module purge
  
-module load intel
-module load impi
 module load python
 module load loadbalance
 
-mpirun lb lb_cmd_file
+mpirun -np 4 lb lb_cmd_file
 ```
 
 Submitting this script via sbatch will run the commands we stored in lb_cmd_file in parallel. A successful job will result in output that looks something like this:
