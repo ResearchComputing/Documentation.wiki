@@ -47,15 +47,17 @@ Now create a job script called `run_hello.sh` that will submit all instances of 
 #!/bin/bash
 
 #SBATCH --nodes=1
-#SBATCH --time 00:02:00
+#SBATCH --time=-00:02:00
 #SBATCH --qos=testing
 #SBATCH --partition shas-testing
 #SBATCH --ntasks=4
-#SBATCH --job-name lbPythonDemo
-#SBATCH --output loadbalance.out
+#SBATCH --job-name=lbPythonDemo
+#SBATCH --output=loadbalance.out
  
 module purge
  
+module load gcc
+module load openmpi
 module load python
 module load loadbalance
 
